@@ -158,8 +158,8 @@ export const portfolioData: PortfolioData = {
         "JWT",
         "Tailwind CSS"
       ],
-      githubUrl: "https://github.com/PChaudhary0403/Chatter_Box",
-      liveUrl: "https://chatter-box-nu.vercel.app/",
+      githubUrl: "https://github.com/PChaudhary0403/ConvoDesk",
+      liveUrl: "https://convodeskchat.vercel.app/",
       category: "Full Stack",
       featured: true
     },
@@ -175,8 +175,8 @@ export const portfolioData: PortfolioData = {
         "JavaScript",
         "Framer Motion"
       ],
-      githubUrl: "https://github.com/placeholder/chessmaster",
-      liveUrl: "https://ai-chess-dun.vercel.app/",
+      githubUrl: "https://github.com/PChaudhary0403/AI-Chess",
+      liveUrl: "https://shatranjiq.vercel.app/",
       category: "Full Stack",
       featured: true
     },
