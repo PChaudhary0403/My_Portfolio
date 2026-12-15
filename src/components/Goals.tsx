@@ -8,9 +8,9 @@ export default function Goals() {
       case "In Progress":
         return "bg-emerald-50 dark:bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border-emerald-200 dark:border-emerald-500/20";
       case "Up Next":
-        return "bg-indigo-50 dark:bg-indigo-500/10 text-indigo-700 dark:text-indigo-400 border-indigo-200 dark:border-indigo-500/20";
+        return "bg-[white] dark:bg-[#2E8B57]/10 text-[#2E8B57] dark:text-[#2E8B57] border-indigo-200 dark:border-[#2E8B57]/20";
       case "Exploring":
-        return "bg-purple-50 dark:bg-purple-500/10 text-purple-700 dark:text-purple-400 border-purple-200 dark:border-purple-500/20";
+        return "bg-purple-50 dark:bg-purple-500/10 text-[#2E8B57] dark:text-[#2E8B57] border-purple-200 dark:border-purple-500/20";
       default:
         return "bg-gray-100 dark:bg-gray-500/10 text-gray-700 dark:text-gray-400 border-gray-200 dark:border-gray-500/20";
     }
@@ -31,7 +31,7 @@ export default function Goals() {
 
   return (
     <section id="goals" className="py-20 relative">
-      <div className="absolute top-1/2 left-0 w-80 h-80 rounded-full bg-indigo-500/5 dark:bg-indigo-600/5 blur-3xl" />
+      <div className="absolute top-1/2 left-0 w-80 h-80 rounded-full bg-[#2E8B57]/5 dark:bg-[#2E8B57]/5 blur-3xl" />
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
@@ -39,9 +39,9 @@ export default function Goals() {
           {/* Left: Career Goals & Aim */}
           <div className="lg:col-span-6 space-y-8 text-left">
             <div>
-              <h2 className="text-xs font-mono font-bold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase">Aspirations</h2>
+              <h2 className="text-xs font-mono font-bold tracking-widest text-[#2E8B57] dark:text-[#2E8B57] uppercase">Aspirations</h2>
               <p className="text-3xl font-extrabold mt-3 text-gray-900 dark:text-white">Career Goals & Aim</p>
-              <div className="w-12 h-1 bg-indigo-600 dark:bg-indigo-500 rounded-full mt-4" />
+              <div className="w-12 h-1 bg-[#2E8B57] dark:bg-[#2E8B57] rounded-full mt-4" />
             </div>
 
             <div className="glass-panel p-6 sm:p-8 rounded-2xl space-y-6">
@@ -64,7 +64,7 @@ export default function Goals() {
                 <div className="space-y-3.5">
                   {portfolioData.careerGoals.objectives.map((obj, idx) => (
                     <div key={idx} className="flex items-start space-x-3">
-                      <div className="text-indigo-600 dark:text-indigo-400 mt-0.5 shrink-0">
+                      <div className="text-[#2E8B57] dark:text-[#2E8B57] mt-0.5 shrink-0">
                         <CheckCircle2 size={16} />
                       </div>
                       <p className="text-gray-700 dark:text-gray-300 text-sm">{obj}</p>
@@ -78,9 +78,9 @@ export default function Goals() {
           {/* Right: Currently Learning */}
           <div className="lg:col-span-6 space-y-8 text-left">
             <div>
-              <h2 className="text-xs font-mono font-bold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase">Growth</h2>
+              <h2 className="text-xs font-mono font-bold tracking-widest text-[#2E8B57] dark:text-[#2E8B57] uppercase">Growth</h2>
               <p className="text-3xl font-extrabold mt-3 text-gray-900 dark:text-white">Currently Learning</p>
-              <div className="w-12 h-1 bg-indigo-600 dark:bg-indigo-500 rounded-full mt-4" />
+              <div className="w-12 h-1 bg-[#2E8B57] dark:bg-[#2E8B57] rounded-full mt-4" />
             </div>
 
             {/* Learning Items Stack */}
@@ -91,7 +91,7 @@ export default function Goals() {
                   className="glass-panel p-5 rounded-xl flex items-start space-x-4 hover:border-gray-300 dark:hover:border-gray-800 transition-colors"
                 >
                   {/* Topic Icon */}
-                  <div className="p-3 rounded-xl bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 text-indigo-600 dark:text-indigo-400 shrink-0">
+                  <div className="p-3 rounded-xl bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 text-[#2E8B57] dark:text-[#2E8B57] shrink-0">
                     <SkillIcon name={item.iconName} size={20} />
                   </div>
 

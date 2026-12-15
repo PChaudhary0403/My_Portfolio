@@ -83,12 +83,12 @@ export default function Navbar() {
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             className="flex items-center space-x-2 group focus:outline-none cursor-pointer"
           >
-            <div className="p-2 rounded-lg bg-indigo-50 dark:bg-indigo-600/10 text-indigo-600 dark:text-indigo-400 border border-indigo-200 dark:border-indigo-500/20 group-hover:border-indigo-500/40 group-hover:bg-indigo-100 dark:group-hover:bg-indigo-600/20 transition-all duration-300">
+            <div className="p-2 rounded-lg bg-[white] dark:bg-[#2E8B57]/10 text-[#2E8B57] dark:text-[#2E8B57] border border-indigo-200 dark:border-[#2E8B57]/20 group-hover:border-[#2E8B57]/40 group-hover:bg-indigo-100 dark:group-hover:bg-[#2E8B57]/20 transition-all duration-300">
               <Terminal size={20} className="group-hover:rotate-6 transition-transform" />
             </div>
-            <span className="font-mono text-lg font-bold text-gray-900 dark:text-gray-100 group-hover:text-indigo-600 dark:group-hover:text-white transition-colors">
+            <span className="font-mono text-lg font-bold text-gray-900 dark:text-gray-100 group-hover:text-[#2E8B57] dark:group-hover:text-white transition-colors">
               {portfolioData.name.toLowerCase()}
-              <span className="text-indigo-600 dark:text-indigo-400">.dev()</span>
+              <span className="text-[#2E8B57] dark:text-[#2E8B57]">.dev()</span>
             </span>
           </button>
 
@@ -99,15 +99,15 @@ export default function Navbar() {
                 <button
                   key={link.id}
                   onClick={() => handleNavClick(link.id)}
-                  className={`text-sm font-medium transition-all duration-200 hover:text-indigo-600 dark:hover:text-indigo-400 cursor-pointer relative py-1 focus:outline-none ${
+                  className={`text-sm font-medium transition-all duration-200 hover:text-[#2E8B57] dark:hover:text-[#2E8B57] cursor-pointer relative py-1 focus:outline-none ${
                     activeSection === link.id
-                      ? "text-indigo-600 dark:text-indigo-400 font-semibold"
+                      ? "text-[#2E8B57] dark:text-[#2E8B57] font-semibold"
                       : "text-gray-600 dark:text-gray-400"
                   }`}
                 >
                   {link.label}
                   {activeSection === link.id && (
-                    <span className="absolute bottom-0 left-0 w-full h-0.5 bg-indigo-600 dark:bg-indigo-500 rounded-full animate-fade-in" />
+                    <span className="absolute bottom-0 left-0 w-full h-0.5 bg-[#2E8B57] dark:bg-[#2E8B57] rounded-full animate-fade-in" />
                   )}
                 </button>
               ))}
@@ -135,7 +135,7 @@ export default function Navbar() {
               </a>
               <button
                 onClick={() => handleNavClick("contact")}
-                className="px-4 py-2 rounded-lg bg-indigo-600 text-white font-medium text-sm hover:bg-indigo-500 transition-all duration-200 border border-indigo-400/20 active:scale-95 cursor-pointer shadow-md shadow-indigo-600/10"
+                className="px-4 py-2 rounded-lg bg-[#2E8B57] text-white font-medium text-sm hover:bg-[#2E8B57] transition-all duration-200 border border-[#2E8B57]/20 active:scale-95 cursor-pointer shadow-md shadow-[#2E8B57]/10"
               >
                 Contact
               </button>
@@ -169,7 +169,7 @@ export default function Navbar() {
               onClick={() => handleNavClick(link.id)}
               className={`block w-full text-left px-3 py-2.5 rounded-lg text-base font-medium transition-colors cursor-pointer ${
                 activeSection === link.id
-                  ? "bg-indigo-50 text-indigo-600 border-l-2 border-indigo-600 dark:bg-indigo-600/10 dark:text-indigo-400 dark:border-indigo-500 pl-2.5"
+                  ? "bg-[white] text-[#2E8B57] border-l-2 border-[#2E8B57] dark:bg-[#2E8B57]/10 dark:text-[#2E8B57] dark:border-[#2E8B57] pl-2.5"
                   : "text-gray-600 hover:text-gray-900 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-white dark:hover:bg-gray-800/30"
               }`}
             >
@@ -197,7 +197,7 @@ export default function Navbar() {
             </div>
             <button
               onClick={() => handleNavClick("contact")}
-              className="px-5 py-2 rounded-lg bg-indigo-600 text-white font-medium text-sm hover:bg-indigo-500 transition-colors cursor-pointer"
+              className="px-5 py-2 rounded-lg bg-[#2E8B57] text-white font-medium text-sm hover:bg-[#2E8B57] transition-colors cursor-pointer"
             >
               Contact
             </button>

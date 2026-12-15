@@ -12,8 +12,14 @@
   --scrollbar-thumb-hover: #9ca3af;
   --grid-line: rgba(0, 0, 0, 0.04);
   --glass-bg: rgba(255, 255, 255, 0.85);
-  --glass-border: rgba(0, 0, 0, 0.08);
-  --glass-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  --glass-border: rgba(46, 139, 87, 0.15);
+  --glass-shadow: 0 8px 32px rgba(22, 75, 53, 0.08);
+}
+
+.dark {
+  --glass-bg: rgba(22, 75, 53, 0.25);
+  --glass-border: rgba(212, 175, 55, 0.2);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
 }
 
 :root.dark,
@@ -41,13 +47,31 @@ body {
 @theme {
   --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
-  
-  --color-primary-50: #f5f3ff;
-  --color-primary-100: #ede9fe;
-  --color-primary-500: #6366f1;
-  --color-primary-600: #4f46e5;
-  --color-primary-700: #4338ca;
-  --color-primary-900: #312e81;
+
+  /* Primary: SeaGreen */
+  --color-primary-50: #edf7f0;
+  --color-primary-100: #d5eddd;
+  --color-primary-500: #2E8B57;
+  --color-primary-600: #267448;
+  --color-primary-700: #1F603C;
+  --color-primary-900: #164B35;
+
+  /* Secondary: Golden */
+  --color-secondary-50: #FFFDF0;
+  --color-secondary-100: #FFF3C4;
+  --color-secondary-500: #D4AF37;
+  --color-secondary-600: #B8952D;
+  --color-secondary-700: #967522;
+
+  /* Typography */
+  --color-text: #263238;
+  --color-heading: #164B35;
+  --color-muted: #64748B;
+
+  /* Backgrounds */
+  --color-background: #F8F6EF;
+  --color-surface: #FFFFFF;
+  --color-border: #E2E8F0;
 }
 
 /* Custom Scrollbar */
@@ -78,15 +102,15 @@ body {
 }
 
 .glow-blue {
-  box-shadow: 0 0 40px -10px rgba(59, 130, 246, 0.2);
+  box-shadow: 0 0 40px -10px #FFD700;
 }
 
 .glow-purple {
-  box-shadow: 0 0 40px -10px rgba(139, 92, 246, 0.2);
+  box-shadow: 0 0 40px -10px #FFD700;
 }
 
 .glow-emerald {
-  box-shadow: 0 0 40px -10px rgba(16, 185, 129, 0.2);
+  box-shadow: 0 0 40px -10px #FFD700;
 }
 
 /* Float Animations */
@@ -120,39 +144,71 @@ body {
 }
 
 .glass-panel:hover {
-  border-color: rgba(99, 102, 241, 0.25);
+  border-color: rgba(46, 139, 87, 0.3);
 }
 
-/* Custom gradient text */
+/* SeaGreen + Gold gradient text */
 .text-gradient {
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  background-image: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #4338ca 100%);
+  background-image: linear-gradient(
+    135deg,
+    #164B35 0%,
+    #2E8B57 50%,
+    #D4AF37 100%
+  );
 }
 
 .dark .text-gradient {
-  background-image: linear-gradient(135deg, #a5b4fc 0%, #6366f1 50%, #4338ca 100%);
+  background-image: linear-gradient(
+    135deg,
+    #A7D7B8 0%,
+    #2E8B57 50%,
+    #E5C76B 100%
+  );
 }
 
+/* Emerald gradient replaced with SeaGreen */
 .text-gradient-emerald {
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  background-image: linear-gradient(135deg, #059669 0%, #10b981 50%, #047857 100%);
+  background-image: linear-gradient(
+    135deg,
+    #164B35 0%,
+    #2E8B57 50%,
+    #267448 100%
+  );
 }
 
 .dark .text-gradient-emerald {
-  background-image: linear-gradient(135deg, #a7f3d0 0%, #10b981 50%, #047857 100%);
+  background-image: linear-gradient(
+    135deg,
+    #A7D7B8 0%,
+    #2E8B57 50%,
+    #267448 100%
+  );
 }
 
+/* Cyan replaced with Golden */
 .text-gradient-cyan {
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  background-image: linear-gradient(135deg, #0891b2 0%, #06b6d4 50%, #0e7490 100%);
+  background-image: linear-gradient(
+    135deg,
+    #FFF3C4 0%,
+    #D4AF37 50%,
+    #967522 100%
+  );
 }
 
 .dark .text-gradient-cyan {
-  background-image: linear-gradient(135deg, #a5f3fc 0%, #06b6d4 50%, #0891b2 100%);
+  background-image: linear-gradient(
+    135deg,
+    #FFF3C4 0%,
+    #E5C76B 50%,
+    #B8952D 100%
+  );
 }

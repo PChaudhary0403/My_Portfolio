@@ -24,20 +24,18 @@ export default function Hero() {
       className="relative min-h-screen pt-28 flex items-center justify-center bg-grid-pattern overflow-hidden"
     >
       {/* Decorative Blur Orbs */}
-      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-indigo-500/15 dark:bg-indigo-600/10 blur-3xl animate-pulse-slow z-0" />
-      <div className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 w-96 h-96 rounded-full bg-purple-500/15 dark:bg-purple-600/10 blur-3xl animate-pulse-slow z-0" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center py-12">
         {/* Left Column - Copy */}
         <div className="lg:col-span-7 space-y-6 text-left">
           {/* Status Badge */}
-          <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-500/10 border border-indigo-200 dark:border-indigo-500/30 text-indigo-700 dark:text-indigo-300 text-xs font-mono">
+          <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-[white] dark:bg-[#2E8B57]/10 border border-[#2E8B57] dark:border-[#2E8B57]/30 text-[#2E8B57] dark:text-[#2E8B57] text-xs font-mono">
             <span>Open for Internship & Job Opportunities</span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-gray-900 dark:text-white">
             Hi, I'm{" "}
-            <span className="text-gradient">
+            <span>
               {portfolioData.name} {portfolioData.lastName}
             </span>
           </h1>
@@ -57,7 +55,7 @@ export default function Hero() {
                 key={idx}
                 className="p-3 rounded-xl bg-white/80 dark:bg-gray-900/40 border border-gray-200/90 dark:border-gray-800/80 backdrop-blur-sm hover:border-indigo-300 dark:hover:border-gray-700/50 shadow-sm dark:shadow-none transition-colors"
               >
-                <div className="text-lg sm:text-xl font-bold text-indigo-600 dark:text-indigo-400">
+                <div className="text-lg sm:text-xl font-bold text-[white] dark:text-[#2632380]">
                   {stat.value}
                 </div>
                 <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">{stat.label}</div>
@@ -69,7 +67,7 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-4 pt-2">
             <button
               onClick={() => handleScrollTo("projects")}
-              className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition-all duration-200 shadow-lg shadow-indigo-600/20 active:scale-98 cursor-pointer group"
+              className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[#2E8B57] hover:bg-[#2E8B57] text-[black] font-medium transition-all duration-200 shadow-lg shadow-[#2E8B57]/20 active:scale-98 cursor-pointer group"
             >
               <span>View Projects</span>
               <ArrowRight
@@ -80,7 +78,7 @@ export default function Hero() {
 
             <button
               onClick={() => handleScrollTo("contact")}
-              className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white hover:bg-gray-50 text-gray-800 border border-gray-200 hover:border-gray-300 shadow-sm dark:bg-gray-900 dark:hover:bg-gray-800 dark:text-gray-200 dark:border-gray-800 dark:hover:border-gray-700 dark:shadow-none font-medium transition-all duration-200 active:scale-98 cursor-pointer"
+              className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[white] hover:bg-[white] text-[#263238] border border-gray-200 hover:border-gray-300 shadow-sm dark:bg-gray-900 dark:hover:bg-gray-800 dark:text-gray-200 dark:border-gray-800 dark:hover:border-gray-700 dark:shadow-none font-medium transition-all duration-200 active:scale-98 cursor-pointer"
             >
               <span>Get in Touch</span>
             </button>
@@ -88,7 +86,7 @@ export default function Hero() {
             <a
               href="/PankajChaudhary_Resume.pdf"
               download="Pankaj_Chaudhary_CV.pdf"
-              className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-gray-50 hover:bg-gray-100 text-gray-700 hover:text-gray-900 border border-dashed border-gray-300 hover:border-indigo-500/40 dark:bg-gray-950 dark:hover:bg-gray-900 dark:text-gray-400 dark:hover:text-white dark:border-gray-800 font-medium transition-all duration-200 cursor-pointer shadow-sm dark:shadow-none"
+              className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-gray-50 hover:bg-gray-100 text-[#263238] hover:text-gray-900 border border-dashed border-gray-300 hover:border-[#2E8B57]/40 dark:bg-gray-950 dark:hover:bg-gray-900 dark:text-gray-400 dark:hover:text-white dark:border-gray-800 font-medium transition-all duration-200 cursor-pointer shadow-sm dark:shadow-none"
             >
               <FileText size={16} className="mr-2" />
               <span>Download CV</span>
@@ -161,7 +159,7 @@ export default function Hero() {
               </div>
 
               {/* Execution Line */}
-              <div className="pt-4 border-t border-gray-200 dark:border-gray-800/80 mt-4 flex items-center space-x-2 text-indigo-600 dark:text-indigo-400">
+              <div className="pt-4 border-t border-gray-200 dark:border-gray-800/80 mt-4 flex items-center space-x-2 text-[#2E8B57] dark:text-[#2E8B57]">
                 <ChevronRight size={16} />
                 <span className="text-gray-500 dark:text-gray-400">developer.</span>
                 <span className="text-blue-600 dark:text-blue-300">sayHello</span>

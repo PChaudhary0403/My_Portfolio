@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="text-center md:text-left">
             <span className="font-mono text-base font-bold text-gray-900 dark:text-gray-200">
               {portfolioData.name.toLowerCase()}
-              <span className="text-indigo-600 dark:text-indigo-400">.dev()</span>
+              <span className="text-[#2E8B57] dark:text-[#2E8B57]">.dev()</span>
             </span>
             <p className="text-xs text-gray-500 mt-1.5">
               Designing and coding clean developer portfolios.

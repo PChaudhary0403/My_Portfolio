@@ -183,15 +183,15 @@ export default function Contact() {
   return (
     <section id="contact" className="py-20 relative overflow-hidden">
       {/* Decorative Orbs */}
-      <div className="absolute bottom-0 left-0 w-96 h-96 rounded-full bg-indigo-500/5 dark:bg-indigo-600/5 blur-3xl z-0" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 rounded-full bg-[#2E8B57]/5 dark:bg-[#2E8B57]/5 blur-3xl z-0" />
       <div className="absolute top-0 right-1/4 w-80 h-80 rounded-full bg-purple-500/5 dark:bg-purple-600/5 blur-3xl z-0" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase">Get In Touch</h2>
+          <h2 className="text-xs font-mono font-bold tracking-widest text-[#2E8B57] dark:text-[#2E8B57] uppercase">Get In Touch</h2>
           <p className="text-3xl sm:text-4xl font-extrabold mt-3 text-gray-900 dark:text-white">Let's Collaborate</p>
-          <div className="w-12 h-1 bg-indigo-600 dark:bg-indigo-500 rounded-full mx-auto mt-4" />
+          <div className="w-12 h-1 bg-[#2E8B57] dark:bg-[#2E8B57] rounded-full mx-auto mt-4" />
         </div>
 
         {/* Contact Grid */}
@@ -217,7 +217,7 @@ export default function Contact() {
                   className={`glass-panel p-5 rounded-xl flex items-center justify-between border border-gray-200 dark:border-gray-800/60 transition-all duration-300 group ${method.color}`}
                 >
                   <div className="flex items-center space-x-4">
-                    <div className="p-3 rounded-lg bg-gray-100 dark:bg-gray-950 text-indigo-600 dark:text-indigo-400 group-hover:scale-110 transition-transform">
+                    <div className="p-3 rounded-lg bg-gray-100 dark:bg-gray-950 text-[#2E8B57] dark:text-[#2E8B57] group-hover:scale-110 transition-transform">
                       {method.icon}
                     </div>
                     <div>
@@ -227,7 +227,7 @@ export default function Contact() {
                       </span>
                     </div>
                   </div>
-                  <span className="text-xs font-mono text-indigo-600 dark:text-indigo-400 font-semibold group-hover:translate-x-1 transition-transform shrink-0 pl-2">
+                  <span className="text-xs font-mono text-[#2E8B57] dark:text-[#2E8B57] font-semibold group-hover:translate-x-1 transition-transform shrink-0 pl-2">
                     {method.cta} →
                   </span>
                 </a>
@@ -236,7 +236,7 @@ export default function Contact() {
 
             {/* Location indicator */}
             <div className="flex items-center space-x-3 p-5 rounded-xl bg-gray-50 dark:bg-gray-950/40 border border-dashed border-gray-300 dark:border-gray-800 text-sm text-gray-600 dark:text-gray-400">
-              <MapPin size={18} className="text-indigo-600 dark:text-indigo-400 shrink-0" />
+              <MapPin size={18} className="text-[#2E8B57] dark:text-[#2E8B57] shrink-0" />
               <span>Based in: <strong className="text-gray-800 dark:text-gray-200">{portfolioData.contact.location}</strong></span>
             </div>
           </div>
@@ -257,7 +257,7 @@ export default function Contact() {
                   </p>
                   <button
                     onClick={() => setStatus("idle")}
-                    className="mt-6 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-mono font-bold transition-colors cursor-pointer"
+                    className="mt-6 px-5 py-2.5 rounded-xl bg-[#2E8B57] hover:bg-[#2E8B57] text-white text-xs font-mono font-bold transition-colors cursor-pointer"
                   >
                     Send Another Message
                   </button>
@@ -276,7 +276,7 @@ export default function Contact() {
                   </p>
                   <button
                     onClick={() => setStatus("idle")}
-                    className="mt-6 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-mono font-bold transition-colors cursor-pointer"
+                    className="mt-6 px-5 py-2.5 rounded-xl bg-[#2E8B57] hover:bg-[#2E8B57] text-white text-xs font-mono font-bold transition-colors cursor-pointer"
                   >
                     Try Again
                   </button>
@@ -306,7 +306,7 @@ export default function Contact() {
                       value={formData.name}
                       onChange={handleChange}
                       placeholder="John Doe"
-                      className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-indigo-500 transition-colors shadow-sm dark:shadow-none ${
+                      className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-[#2E8B57] transition-colors shadow-sm dark:shadow-none ${
                         errors.name ? "border-red-500" : "border-gray-200 dark:border-gray-800"
                       }`}
                     />
@@ -329,7 +329,7 @@ export default function Contact() {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="johndoe@example.com"
-                      className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-indigo-500 transition-colors shadow-sm dark:shadow-none ${
+                      className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-[#2E8B57] transition-colors shadow-sm dark:shadow-none ${
                         errors.email ? "border-red-500" : "border-gray-200 dark:border-gray-800"
                       }`}
                     />
@@ -353,7 +353,7 @@ export default function Contact() {
                     value={formData.subject}
                     onChange={handleChange}
                     placeholder="Internship / Job Opportunities"
-                    className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-indigo-500 transition-colors shadow-sm dark:shadow-none ${
+                    className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-[#2E8B57] transition-colors shadow-sm dark:shadow-none ${
                       errors.subject ? "border-red-500" : "border-gray-200 dark:border-gray-800"
                     }`}
                   />
@@ -376,7 +376,7 @@ export default function Contact() {
                     value={formData.message}
                     onChange={handleChange}
                     placeholder="Hello! I would love to discuss a project with you..."
-                    className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-indigo-500 transition-colors resize-none shadow-sm dark:shadow-none ${
+                    className={`w-full px-4 py-3 rounded-xl bg-white dark:bg-gray-950 border text-sm text-gray-900 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:border-[#2E8B57] transition-colors resize-none shadow-sm dark:shadow-none ${
                       errors.message ? "border-red-500" : "border-gray-200 dark:border-gray-800"
                     }`}
                   />
@@ -391,7 +391,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={status === "sending" || monthlySubmissionCount >= MONTHLY_REQUEST_LIMIT}
-                  className="w-full flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-sm transition-all duration-200 shadow-md shadow-indigo-600/15 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+                  className="w-full flex items-center justify-center space-x-2 py-3.5 px-6 rounded-xl bg-[#2E8B57] hover:bg-[#2E8B57] text-white font-medium text-sm transition-all duration-200 shadow-md shadow-[#2E8B57]/15 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
                 >
                   {monthlySubmissionCount >= MONTHLY_REQUEST_LIMIT ? (
                     <>

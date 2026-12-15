@@ -14,9 +14,9 @@ export default function ThemeToggle() {
       className="fixed bottom-6 right-6 z-[9999] p-3.5 rounded-full shadow-2xl cursor-pointer
         bg-white text-amber-500 border border-gray-200 shadow-gray-400/50
         hover:bg-gray-50 hover:border-amber-400 hover:scale-110
-        dark:bg-gray-900 dark:text-indigo-400 dark:border-gray-700 dark:shadow-black/60
-        dark:hover:bg-gray-800 dark:hover:border-indigo-400 dark:hover:scale-110
-        backdrop-blur-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 active:scale-95 group"
+        dark:bg-gray-900 dark:text-[#2E8B57] dark:border-gray-700 dark:shadow-black/60
+        dark:hover:bg-gray-800 dark:hover:border-[#2E8B57] dark:hover:scale-110
+        backdrop-blur-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#2E8B57] active:scale-95 group"
     >
       <div className="relative w-6 h-6 flex items-center justify-center">
         <Sun
@@ -31,8 +31,8 @@ export default function ThemeToggle() {
           size={22}
           className={`absolute transition-all duration-500 transform ${
             isDark
-              ? "rotate-0 scale-100 opacity-100 text-indigo-400 group-hover:-rotate-12"
-              : "-rotate-90 scale-0 opacity-0 text-indigo-400"
+              ? "rotate-0 scale-100 opacity-100 text-[#2E8B57] group-hover:-rotate-12"
+              : "-rotate-90 scale-0 opacity-0 text-[#2E8B57]"
           }`}
         />
       </div>
