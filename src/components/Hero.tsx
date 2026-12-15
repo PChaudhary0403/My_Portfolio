@@ -55,7 +55,7 @@ export default function Hero() {
                 key={idx}
                 className="p-3 rounded-xl bg-white/80 dark:bg-gray-900/40 border border-gray-200/90 dark:border-gray-800/80 backdrop-blur-sm hover:border-indigo-300 dark:hover:border-gray-700/50 shadow-sm dark:shadow-none transition-colors"
               >
-                <div className="text-lg sm:text-xl font-bold text-[white] dark:text-[#2632380]">
+                <div className="text-lg sm:text-xl font-bold text-[grey] dark:text-[#2632380]">
                   {stat.value}
                 </div>
                 <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">{stat.label}</div>
