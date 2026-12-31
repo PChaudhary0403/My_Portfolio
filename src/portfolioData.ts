@@ -1,5 +1,5 @@
 
-import avatarImg from "./assets/Screenshot.png";
+import avatarImg from "./assets/My_Photo_hackathon.jpeg";
 
 export interface EducationItem {
   degree: string;
@@ -211,7 +211,7 @@ export const portfolioData: PortfolioData = {
       category: "Full Stack",
       featured: false
     },
-    
+
     {
       id: "proj5",
       title: "Raahi - Travel Companion Web App",
@@ -234,14 +234,14 @@ export const portfolioData: PortfolioData = {
       featured: true
     },
     {
-      id:"proj6",
+      id: "proj6",
       title: "INSIGHT - Adaptive Health & Wellness App",
       description:
         "A personal health and wellness companion that combines daily planning, habit tracking, productivity insights, and digital wellness monitoring to help users build healthier routines.",
-    
+
       longDescription:
         "INSIGHT is a Flutter-based adaptive wellness application designed to help users improve their daily routines through structured planning and behavioral insights. It includes a daily task planner, activity tick sheet, discipline tracking, productivity scoring, and a digital wellness module that monitors screen time and generates behavioral insights. The application also supports personalized reminders, progress visualization, persistent local storage, and light/dark themes, bringing multiple aspects of personal well-being into one platform.",
-    
+
       technologies: [
         "Flutter",
         "Dart",
@@ -252,15 +252,15 @@ export const portfolioData: PortfolioData = {
         "Go Router",
         "Dio"
       ],
-    
+
       category: "Mobile App",
       featured: false,
-    
+
       liveUrl: "https://insight-fitness.vercel.app/",
       githubUrl: "https://github.com/PChaudhary0403/Insight_Fitness"
     }
-    
-    
+
+
   ],
 
   careerGoals: {
