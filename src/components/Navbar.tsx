@@ -2,6 +2,12 @@ import { useState, useEffect } from "react";
 import { Menu, X, Terminal } from "lucide-react";
 import { Github, Linkedin } from "./SocialIcons";
 import { portfolioData } from "../portfolioData";
+import {
+  navigateTo,
+  parseProjectSlug,
+  scrollToSectionId,
+  usePathname,
+} from "../utils/navigation";
 
 const NAV_LINKS = [
   { label: "About", id: "about" },
@@ -16,6 +22,9 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
+  const pathname = usePathname();
+  const isProjectPage = parseProjectSlug(pathname) !== null;
+  const currentActiveSection = isProjectPage ? "projects" : activeSection;
 
   const navLinks = NAV_LINKS;
 
@@ -27,6 +36,8 @@ export default function Navbar() {
       } else {
         setScrolled(false);
       }
+
+      if (isProjectPage) return;
 
       // Track active section
       const sections = ["home", ...NAV_LINKS.map((link) => link.id)];
@@ -49,23 +60,24 @@ export default function Navbar() {
 
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [isProjectPage]);
 
   const handleNavClick = (id: string) => {
     setIsOpen(false);
-    const element = document.getElementById(id);
-    if (element) {
-      const offset = 80; // height of navbar
-      const bodyRect = document.body.getBoundingClientRect().top;
-      const elementRect = element.getBoundingClientRect().top;
-      const elementPosition = elementRect - bodyRect;
-      const offsetPosition = elementPosition - offset;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: "smooth",
-      });
+    if (isProjectPage) {
+      navigateTo("/", { scrollToId: id });
+      return;
     }
+    scrollToSectionId(id, "smooth");
+  };
+
+  const handleLogoClick = () => {
+    setIsOpen(false);
+    if (isProjectPage) {
+      navigateTo("/");
+      return;
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
@@ -80,7 +92,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <button
-            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            onClick={handleLogoClick}
             className="flex items-center space-x-2 group focus:outline-none cursor-pointer"
           >
             <div className="p-2 rounded-lg bg-[white] dark:bg-[#2E8B57]/10 text-[#2E8B57] dark:text-[#2E8B57] border border-indigo-200 dark:border-[#2E8B57]/20 group-hover:border-[#2E8B57]/40 group-hover:bg-indigo-100 dark:group-hover:bg-[#2E8B57]/20 transition-all duration-300">
@@ -100,13 +112,13 @@ export default function Navbar() {
                   key={link.id}
                   onClick={() => handleNavClick(link.id)}
                   className={`text-sm font-medium transition-all duration-200 hover:text-[#2E8B57] dark:hover:text-[#2E8B57] cursor-pointer relative py-1 focus:outline-none ${
-                    activeSection === link.id
+                    currentActiveSection === link.id
                       ? "text-[#2E8B57] dark:text-[#2E8B57] font-semibold"
                       : "text-gray-600 dark:text-gray-400"
                   }`}
                 >
                   {link.label}
-                  {activeSection === link.id && (
+                  {currentActiveSection === link.id && (
                     <span className="absolute bottom-0 left-0 w-full h-0.5 bg-[#2E8B57] dark:bg-[#2E8B57] rounded-full animate-fade-in" />
                   )}
                 </button>
@@ -168,7 +180,7 @@ export default function Navbar() {
               key={link.id}
               onClick={() => handleNavClick(link.id)}
               className={`block w-full text-left px-3 py-2.5 rounded-lg text-base font-medium transition-colors cursor-pointer ${
-                activeSection === link.id
+                currentActiveSection === link.id
                   ? "bg-[white] text-[#2E8B57] border-l-2 border-[#2E8B57] dark:bg-[#2E8B57]/10 dark:text-[#2E8B57] dark:border-[#2E8B57] pl-2.5"
                   : "text-gray-600 hover:text-gray-900 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-white dark:hover:bg-gray-800/30"
               }`}

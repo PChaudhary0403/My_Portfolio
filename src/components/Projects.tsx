@@ -1,8 +1,10 @@
 import { useState } from "react";
-import { ExternalLink, Code } from "lucide-react";
+import { ArrowUpRight, ExternalLink, Code } from "lucide-react";
 import { Github } from "./SocialIcons";
 import { portfolioData } from "../portfolioData";
 import type { ProjectItem } from "../portfolioData";
+import { getProjectPath } from "../data/projectDetails";
+import { navigateTo } from "../utils/navigation";
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState<string>("All");
@@ -47,10 +49,28 @@ export default function Projects() {
 
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {filteredProjects.map((project: ProjectItem) => (
+          {filteredProjects.map((project: ProjectItem) => {
+            const projectPath = getProjectPath(project);
+
+            const handleOpenDetails = () => {
+              navigateTo(projectPath);
+            };
+
+            return (
             <article
               key={project.id}
-              className="glass-panel rounded-2xl overflow-hidden flex flex-col h-full hover:-translate-y-1.5 transition-all duration-300 shadow-xl group"
+              onClick={handleOpenDetails}
+              onKeyDown={(e) => {
+                if (e.target !== e.currentTarget) return;
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  handleOpenDetails();
+                }
+              }}
+              role="link"
+              tabIndex={0}
+              aria-label={`View details for ${project.title}`}
+              className="glass-panel rounded-2xl overflow-hidden flex flex-col h-full hover:-translate-y-1.5 transition-all duration-300 shadow-xl group cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2E8B57]/60"
             >
               {/* Card Header visual representation */}
               <div className="relative h-48 bg-gray-100/90 dark:bg-[#090d16] border-b border-gray-200 dark:border-gray-900 flex items-center justify-center p-6 overflow-hidden">
@@ -72,13 +92,29 @@ export default function Projects() {
                     Featured
                   </span>
                 )}
+
+                {/* Subtle hover cue */}
+                <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-white/90 dark:bg-gray-950/90 border border-[#2E8B57]/30 text-[10px] font-mono text-[#2E8B57] opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200">
+                  View Details
+                  <ArrowUpRight size={12} />
+                </span>
               </div>
 
               {/* Card Body */}
               <div className="p-6 flex-grow flex flex-col justify-between text-left">
                 <div className="space-y-3">
                   <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 group-hover:text-[#2E8B57] dark:group-hover:text-[#2E8B57] transition-colors duration-200">
-                    {project.title}
+                    <a
+                      href={projectPath}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        handleOpenDetails();
+                      }}
+                      className="focus:outline-none"
+                    >
+                      {project.title}
+                    </a>
                   </h3>
                   
                   <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
@@ -106,6 +142,7 @@ export default function Projects() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
                       className="inline-flex items-center text-xs font-mono text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors"
                     >
                       <Github size={14} className="mr-1.5" />
@@ -116,6 +153,7 @@ export default function Projects() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
                       className="inline-flex items-center text-xs font-mono text-[#2E8B57] hover:text-[#2E8B57] dark:text-[#2E8B57] dark:hover:text-indigo-300 transition-colors"
                     >
                       <span>Live Demo</span>
@@ -125,7 +163,8 @@ export default function Projects() {
                 </div>
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

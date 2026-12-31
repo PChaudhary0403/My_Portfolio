@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Productivity Score &amp; Digital Wellness Charts">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d14"/>
+      <stop offset="55%" stop-color="#0b1519"/>
+      <stop offset="100%" stop-color="#050a0f"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E8B57"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.2" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#2E8B57" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2E8B57" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.82" r="0.5">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#glow1)"/>
+  <rect width="1600" height="900" fill="url(#glow2)"/>
+
+  <!-- Top Header Label -->
+  <g transform="translate(88, 62)">
+    <rect x="0" y="0" width="157.5" height="30" rx="15" fill="rgba(46,139,87,0.14)" stroke="rgba(46,139,87,0.45)"/>
+    <circle cx="16" cy="15" r="4" fill="#2E8B57"/>
+    <text x="30" y="20" fill="#A7D7B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="0.8">SCREENSHOT 02</text>
+
+    <rect x="1220" y="0" width="204" height="30" rx="15" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.32)"/>
+    <text x="1322" y="20" text-anchor="middle" fill="#E5C76B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.6">PLACEHOLDER PREVIEW</text>
+  </g>
+
+  <!-- Main Window Frame -->
+  <g filter="url(#shadow)" transform="translate(88, 122)">
+    <rect width="1424" height="712" rx="22" fill="#0d131a" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+    <!-- Window Chrome -->
+    <rect width="1424" height="50" rx="22" fill="#121a23"/>
+    <rect y="28" width="1424" height="22" fill="#121a23"/>
+    <line x1="0" y1="50" x2="1424" y2="50" stroke="rgba(255,255,255,0.07)"/>
+    <circle cx="28" cy="25" r="6" fill="#ef4444" fill-opacity="0.8"/>
+    <circle cx="48" cy="25" r="6" fill="#eab308" fill-opacity="0.8"/>
+    <circle cx="68" cy="25" r="6" fill="#22c55e" fill-opacity="0.8"/>
+    <rect x="522" y="13" width="380" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.06)"/>
+    <text x="712" y="29" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">insight/analytics</text>
+
+    <!-- Inside Content -->
+    <g transform="translate(0, 50)">
+      
+    <g transform="translate(88, 72)">
+      <rect width="1248" height="496" rx="20" fill="#121c26" stroke="rgba(255,255,255,0.08)"/>
+      <text x="40" y="56" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Weekly Discipline &amp; Wellness Trend</text>
+      
+        <g transform="translate(100, 410)">
+          <rect x="0" y="-179.79999999999998" width="78" height="179.79999999999998" rx="12" fill="url(#accentGrad)" fill-opacity="0.88"/>
+          <text x="39" y="-193.79999999999998" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">62%</text>
+          <text x="39" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">Mon</text>
+        </g>
+      
+        <g transform="translate(258, 410)">
+          <rect x="0" y="-214.6" width="78" height="214.6" rx="12" fill="url(#accentGrad)" fill-opacity="0.88"/>
+          <text x="39" y="-228.6" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">74%</text>
+          <text x="39" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">Tue</text>
+        </g>
+      
+        <g transform="translate(416, 410)">
+          <rect x="0" y="-197.2" width="78" height="197.2" rx="12" fill="url(#accentGrad)" fill-opacity="0.88"/>
+          <text x="39" y="-211.2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">68%</text>
+          <text x="39" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">Wed</text>
+        </g>
+      
+        <g transform="translate(574, 410)">
+          <rect x="0" y="-243.6" width="78" height="243.6" rx="12" fill="url(#accentGrad)" fill-opacity="0.88"/>
+          <text x="39" y="-257.6" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">84%</text>
+          <text x="39" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">Thu</text>
+        </g>
+      
+        <g transform="translate(732, 410)">
+          <rect x="0" y="-263.9" width="78" height="263.9" rx="12" fill="url(#accentGrad)" fill-opacity="0.88"/>
+          <text x="39" y="-277.9" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">91%</text>
+          <text x="39" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">Fri</text>
+        </g>
+      
+        <g transform="translate(890, 410)">
+          <rect x="0" y="-229.1" width="78" height="229.1" rx="12" fill="url(#accentGrad)" fill-opacity="0.88"/>
+          <text x="39" y="-243.1" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">79%</text>
+          <text x="39" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">Sat</text>
+        </g>
+      
+        <g transform="translate(1048, 410)">
+          <rect x="0" y="-249.4" width="78" height="249.4" rx="12" fill="url(#accentGrad)" fill-opacity="0.88"/>
+          <text x="39" y="-263.4" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">86%</text>
+          <text x="39" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">Sun</text>
+        </g>
+      
+    </g>
+  
+    </g>
+  </g>
+
+  <!-- Bottom Caption Strip -->
+  <g transform="translate(88, 864)">
+    <text x="0" y="0" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700">Productivity Score &amp; Digital Wellness Charts</text>
+    <text x="1424" y="0" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Fl Chart visualizations for screen-time &amp; habit consistency</text>
+  </g>
+</svg>

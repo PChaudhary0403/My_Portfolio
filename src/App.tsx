@@ -7,10 +7,15 @@ import Goals from "./components/Goals";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import ProjectDetailsPage from "./components/ProjectDetailsPage";
 import ThemeToggle from "./components/ThemeToggle";
 import { ThemeProvider } from "./context/ThemeContext";
+import { parseProjectSlug, usePathname } from "./utils/navigation";
 
 function PortfolioContent() {
+  const pathname = usePathname();
+  const projectSlug = parseProjectSlug(pathname);
+
   return (
     <div className="min-h-screen flex flex-col font-sans antialiased overflow-x-hidden bg-[var(--bg-primary)] text-[var(--text-primary)] transition-colors duration-300">
       {/* Navigation bar */}
@@ -19,15 +24,21 @@ function PortfolioContent() {
       {/* Floating Theme Toggle Button */}
       <ThemeToggle />
 
-      {/* Portfolio Sections */}
+      {/* Active Page Content */}
       <main className="flex-grow">
-        <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Goals />
-        <Education />
-        <Contact />
+        {projectSlug ? (
+          <ProjectDetailsPage key={projectSlug} slug={projectSlug} />
+        ) : (
+          <>
+            <Hero />
+            <About />
+            <Skills />
+            <Projects />
+            <Goals />
+            <Education />
+            <Contact />
+          </>
+        )}
       </main>
 
       {/* Footer information */}
